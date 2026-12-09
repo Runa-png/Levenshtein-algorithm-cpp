@@ -10,7 +10,7 @@ using namespace std;
 int main() {
   calculateStringDistance calculateObject = calculateStringDistance();
 
-  calculateObject.start("AC", "ABC");
+  cout << calculateObject.start("AB", "ABC") << endl;
 
   return 0;
 }

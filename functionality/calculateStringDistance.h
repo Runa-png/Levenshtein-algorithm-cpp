@@ -2,5 +2,8 @@
 
 class calculateStringDistance {
   public:
-    void start(std::string, std::string);
+    int start(std::string, std::string);
+    int calculateCell(int top, int left, int topLeft, char letter1, char letter2);
 };
+
+void printMap(std::vector<std::vector<int>>);
