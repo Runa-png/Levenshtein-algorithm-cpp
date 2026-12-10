@@ -10,7 +10,8 @@ using namespace std;
 int main() {
   calculateStringDistance calculateObject = calculateStringDistance();
 
-  cout << calculateObject.start("AB", "ABC") << endl;
+  cout << calculateObject.partial_comparison("ACT RIGHT", "AGG") << endl;
+  // cout << calculateObject.partial_comparison("ABCDEF", "ABC") << endl;
 
   return 0;
 }
